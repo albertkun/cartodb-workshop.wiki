@@ -5,7 +5,7 @@
 1. Then click on the "Slides" Template
 1. Make sure that your url is http:// and not https:// - it won't work properely unless you make this switch.
 
-<img width=400 src="http://sandbox.idre.ucla.edu/Workshops/storytelling2.png">
+<img width=400 src="http://i.imgur.com/IhQ7qy4.png">
 
 1. You should see this page
 
