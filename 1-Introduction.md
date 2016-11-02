@@ -1,4 +1,4 @@
-> Open Notebook: Use the following <a href="https://goo.gl/Yde3w8" target="_blank">Google Doc</a> during this workshop
+> Open Notebook: Use the following <a href="https://docs.google.com/document/d/1OsEta8QOMyP7T75WH_PV0HBqDtYCK8qj_U9BB-swFpc/" target="_blank">Google Doc</a> during this workshop
 
 # What can CartoDB do?
 * <a href="http://www.milliondollarhoods.org" target="_blank">Million Dollar Hoods</a>
