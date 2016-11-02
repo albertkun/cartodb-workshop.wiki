@@ -34,5 +34,5 @@
  
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/changebasemaps.jpg">
 
-2. Finally, export your map and copy and paste it into the workshop <a href="https://goo.gl/Yde3w8" target="_blank">google doc's Map Gallery</a>
+2. Finally, export your map and copy and paste it into the workshop <a href="https://docs.google.com/document/d/1OsEta8QOMyP7T75WH_PV0HBqDtYCK8qj_U9BB-swFpc/edit#heading=h.fdfh2lbses36" target="_blank">google doc's Map Gallery</a>
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%204.32.24%20PM.jpg">
